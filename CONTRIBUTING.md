@@ -5,7 +5,7 @@ Issues and bug reports are welcome.
 ## Contributor agreement
 
 SynckHub Core is offered under the AGPL and under a commercial licence, so
-SynergyOS must hold the rights to every line. A code contribution is accepted
+Synergy Inc. must hold the rights to every line. A code contribution is accepted
 only from someone who has signed the SynckHub contributor agreement.
 
 ## Branches

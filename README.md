@@ -41,11 +41,14 @@ cargo build --locked --release -p synckhub-community
 
 SynckHub Core and SynckHub Community are licensed under the
 [GNU Affero General Public License v3.0 only](LICENSE). They are also available
-under a commercial licence from SynergyOS, for products that cannot meet the
+under a commercial licence from Synergy Inc., for products that cannot meet the
 AGPL's terms. Synck, the engine, format and client this builds on, is
 Apache-2.0.
 
-"SynckHub" is a trademark of SynergyOS. The licence covers the code, not the
+Copies and modified versions must keep the copyright notice and author credit
+in [NOTICE](NOTICE), an additional term under section 7(b) of the AGPL.
+
+"SynckHub" is a trademark of Synergy Inc. The licence covers the code, not the
 name: a modified or hosted version must not be called SynckHub.
 
 ## Contributing

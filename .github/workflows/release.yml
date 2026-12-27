@@ -51,7 +51,7 @@ jobs:
           "$binary" init "$(mktemp -d)/state"
           name="synckhub-community-$VERSION-$TARGET"
           mkdir -p "dist/$name"
-          cp "$binary" LICENSE README.md "dist/$name/"
+          cp "$binary" LICENSE NOTICE README.md "dist/$name/"
           (cd dist && zip -qr "$name.zip" "$name" && sha256sum "$name.zip" > SHA256SUMS.txt)
       - name: Open the draft release
         env:

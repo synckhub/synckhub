@@ -4,8 +4,9 @@
 //! permissions, sign-in and keys are not here.
 //!
 //! Licensed under AGPL-3.0-only, and under a commercial licence from
-//! SynergyOS. It builds on the Apache-2.0 `synck-local` repository API,
-//! which anyone may use to write their own server.
+//! Synergy Inc. An additional term under section 7(b) of the AGPL is in the
+//! repository's `NOTICE`. It builds on the Apache-2.0 `synck-local` repository
+//! API, which anyone may use to write their own server.
 
 mod error;
 mod http;

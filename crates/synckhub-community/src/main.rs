@@ -1,4 +1,7 @@
 //! `synckhub-community`: SynckHub Community's command line.
+//!
+//! Licensed under AGPL-3.0-only, with an additional term under section 7(b) in
+//! the repository's `NOTICE`.
 
 use std::net::SocketAddr;
 use std::path::{Path, PathBuf};
