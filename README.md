@@ -2,7 +2,7 @@
 
 The open core of SynckHub. SynckHub Community lets you run your repositories
 on your own server and keep working without SynckHub: with our apps, your own
-apps or the [`synck`](https://github.com/synergyos/synck) command line.
+apps or the [`synck`](https://github.com/synckhub/synck) command line.
 
 This repository holds two crates:
 

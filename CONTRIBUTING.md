@@ -27,6 +27,6 @@ The tests build the `synck` client from the Synck revision pinned in
 compatibility contracts: say what a change does to them.
 
 Synck crates are pinned to one public revision of
-[synergyos/synck](https://github.com/synergyos/synck). Dependencies must not be
+[synckhub/synck](https://github.com/synckhub/synck). Dependencies must not be
 under the GPL or AGPL (`deny.toml`), or the commercial licence would not be
 possible.

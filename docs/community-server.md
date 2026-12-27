@@ -1,7 +1,7 @@
 # SynckHub Community server
 
 `synckhub-community` serves repositories over Synck protocols 2 and 3
-([protocol](https://github.com/synergyos/synck/blob/dev/docs/spec/protocol.md))
+([protocol](https://github.com/synckhub/synck/blob/dev/docs/spec/protocol.md))
 to one owner's devices and agents and to the people they give a token. It is
 your way out: run your repositories on your own server, without SynckHub. It
 has no folder permissions, encryption, mail or web UI. It is built on
@@ -172,7 +172,7 @@ Leave the server on `127.0.0.1`: Caddy is the only listener on the network.
 ## Clients
 
 `synck clone https://HOST/v2/repositories/REPO_ID` makes a working tree that
-pulls and pushes over these routes ([HTTPS clones](https://github.com/synergyos/synck/blob/dev/docs/local-repository.md)). The
+pulls and pushes over these routes ([HTTPS clones](https://github.com/synckhub/synck/blob/dev/docs/local-repository.md)). The
 server's own repository directory keeps working as before; its working tree
 takes in remote commits at its next `synck pull`.
 
@@ -193,7 +193,7 @@ by item ID; `cat FOLDER/ITEM_ID` renders a record from its own history as
 cannot be read this way. The reading code is `synck_local::remote_read`.
 
 `synck checkout URL [DIR] --include PATH` writes working files without the
-history ([server checkouts](https://github.com/synergyos/synck/blob/dev/docs/local-repository.md#server-checkouts-working-files-without-history)):
+history ([server checkouts](https://github.com/synckhub/synck/blob/dev/docs/local-repository.md#server-checkouts-working-files-without-history)):
 it follows its paths through rooted `/state` reads, resolves them with
 `/paths`, reads file versions with `/items/histories`, fetches content with
 `/objects` and commits through `/proposals`. `synck fetch PATH` reads only
